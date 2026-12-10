@@ -24,7 +24,7 @@ namespace kp2026
             int rotation = ((rot % 26) + 26) % 26;
 
             // nothing to do
-            if (rotation == 26)
+            if (rotation == 0)
             {
                 return encrypted;
             }
